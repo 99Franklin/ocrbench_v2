@@ -1,0 +1,567 @@
+/* ==========================================================================
+   OCRBench v2.2 Leaderboard Stylesheet
+   Clean academic blue theme, red upgrade headline, fixed-width aligned tables.
+   ========================================================================== */
+
+:root {
+  --v22-max-width: 1360px;
+  --v22-primary: #1d4ed8;
+  --v22-primary-soft: #eff6ff;
+  --v22-header-bg: #e6f0fa;
+  --v22-header-text: #1e3a5f;
+  --v22-border: #d6e4f2;
+  --v22-red-strong: #b91c1c;
+}
+
+body {
+  background-color: #f8fafc;
+  font-family: 'Google Sans', 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  color: #1f2937;
+}
+
+/* ---------- Sticky Top Version Switcher Bar (Single Clean Switcher) ---------- */
+.v22-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+  padding: 0.65rem 1rem;
+}
+
+.v22-topbar-inner {
+  max-width: var(--v22-max-width);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.v22-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-weight: 800;
+  font-size: 1.08rem;
+  color: #0f172a;
+  text-decoration: none;
+}
+
+.v22-brand-badge {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.03em;
+}
+
+.v22-page-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #f1f5f9;
+  padding: 5px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+}
+
+.v22-switch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 1.1rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.v22-switch-btn.is-active-v22 {
+  background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%);
+  color: #ffffff !important;
+  box-shadow: 0 3px 10px rgba(37, 99, 235, 0.28);
+}
+
+.v22-switch-btn.is-legacy-cta {
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  color: #92400e !important;
+  border: 1px solid #f59e0b;
+  box-shadow: 0 2px 6px rgba(245, 158, 11, 0.18);
+}
+
+.v22-switch-btn.is-legacy-cta:hover {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.v22-switch-btn.is-active-legacy {
+  background: linear-gradient(135deg, #b45309 0%, #d97706 100%);
+  color: #ffffff !important;
+  box-shadow: 0 3px 10px rgba(217, 119, 6, 0.3);
+}
+
+.v22-switch-btn.is-back-v22 {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  color: #1e40af !important;
+  border: 1px solid #60a5fa;
+}
+
+.v22-switch-btn.is-back-v22:hover {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: #ffffff !important;
+}
+
+.v22-pill-tag {
+  font-size: 0.7rem;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-weight: 800;
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.is-legacy-cta .v22-pill-tag {
+  background: #f59e0b;
+  color: #fff;
+}
+
+/* ---------- Top Upgrade Announcement Box (Theme Blue Frame + Red Headline) ---------- */
+.v22-announcement-wrap {
+  max-width: var(--v22-max-width);
+  margin: 1.2rem auto 0.5rem auto;
+  padding: 0 1rem;
+}
+
+.v22-upgrade-banner {
+  background: linear-gradient(180deg, #f0f7ff 0%, #ffffff 100%);
+  border: 1.5px solid #93c5fd;
+  border-left: 6px solid #2563eb;
+  border-radius: 12px;
+  padding: 1.15rem 1.45rem;
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.06);
+}
+
+.v22-upgrade-headline {
+  color: var(--v22-red-strong);
+  font-size: 1.24rem;
+  font-weight: 800;
+  line-height: 1.35;
+  margin: 0 0 0.45rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.v22-upgrade-lead {
+  color: #334155;
+  font-size: 0.96rem;
+  font-weight: 500;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.v22-upgrade-lead strong {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+/* ---------- Hero Section ---------- */
+.v22-hero {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1.55rem 1rem 1.35rem 1rem;
+  margin-top: 0.7rem;
+}
+
+.v22-hero .publication-title {
+  font-size: 2.02rem !important;
+  line-height: 1.26;
+  margin-bottom: 0.9rem !important;
+  color: #0f172a;
+}
+
+/* ---------- Main Leaderboard Container ---------- */
+.v22-leaderboard-section {
+  padding: 1.7rem 1rem 2.5rem 1rem;
+}
+
+.v22-wide-container {
+  max-width: var(--v22-max-width);
+  margin: 0 auto;
+}
+
+.v22-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.15rem;
+}
+
+.v22-section-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #1e3a8a;
+  margin: 0;
+  text-align: center;
+}
+
+/* ---------- Clean Toolbar (Period + Open-Source Filter Only) ---------- */
+.v22-toolbar {
+  background: #ffffff;
+  border: 1px solid var(--v22-border);
+  border-radius: 12px;
+  padding: 0.8rem 1.2rem;
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.5rem;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+}
+
+.v22-control-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.v22-control-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #475569;
+  margin-right: 0.15rem;
+}
+
+.v22-seg-group {
+  display: inline-flex;
+  background: #f1f5f9;
+  padding: 3px;
+  border-radius: 8px;
+  border: 1px solid #dbe3ee;
+}
+
+.v22-seg-btn {
+  border: 0;
+  background: transparent;
+  color: #334155;
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 0.36rem 0.88rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  white-space: nowrap;
+}
+
+.v22-seg-btn:hover:not(.active) {
+  background: rgba(37, 99, 235, 0.08);
+  color: #1d4ed8;
+}
+
+.v22-seg-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 1px 4px rgba(37, 99, 235, 0.25);
+}
+
+/* ---------- Identical-Width Leaderboard Table Cards ---------- */
+.v22-table-card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid var(--v22-border);
+  border-radius: 14px;
+  box-shadow: 0 6px 22px rgba(30, 58, 138, 0.05);
+  margin: 0 0 1.85rem 0;
+  overflow: hidden;
+}
+
+.v22-card-header {
+  background: linear-gradient(90deg, #f0f7ff 0%, #f8fbff 100%);
+  border-bottom: 1px solid var(--v22-border);
+  padding: 0.8rem 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.v22-card-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: #1e3a5f;
+}
+
+.v22-card-subtitle {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #64748b;
+  background: #ffffff;
+  border: 1px solid #dbe7f5;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+.v22-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Both English & Chinese tables share identical outer width & fixed column geometry */
+table.v22-table {
+  width: 100% !important;
+  min-width: 1180px;
+  table-layout: fixed !important;
+  border-collapse: collapse !important;
+  margin: 0 !important;
+  font-size: 13.5px;
+  font-variant-numeric: tabular-nums;
+  box-shadow: none !important;
+}
+
+table.v22-table::after {
+  display: none !important;
+}
+
+table.v22-table thead {
+  background-color: var(--v22-header-bg);
+}
+
+table.v22-table thead th {
+  color: var(--v22-header-text);
+  font-weight: 800;
+  font-size: 12.5px;
+  padding: 0.68rem 0.35rem;
+  border-bottom: 2px solid #bfd4ea;
+  text-align: center !important;
+  vertical-align: middle;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  user-select: none;
+}
+
+table.v22-table thead th.col-method {
+  text-align: left !important;
+  padding-left: 0.75rem;
+}
+
+table.v22-table thead th.is-sortable {
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+table.v22-table thead th.is-sortable:hover {
+  background-color: #d6e7f8;
+  color: #1d4ed8;
+}
+
+table.v22-table thead th.is-sorted {
+  background-color: #cfe3f8;
+  color: #1e40af;
+}
+
+.v22-sort-icon {
+  font-size: 0.72rem;
+  margin-left: 2px;
+  opacity: 0.55;
+}
+
+th.is-sorted .v22-sort-icon {
+  opacity: 1;
+  color: #1d4ed8;
+}
+
+table.v22-table tbody td {
+  padding: 0.6rem 0.35rem;
+  border-bottom: 1px solid #eef2f7;
+  text-align: center;
+  vertical-align: middle;
+  color: #1e293b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+table.v22-table tbody tr:nth-child(even) {
+  background-color: #fafcff;
+}
+
+table.v22-table tbody tr:hover {
+  background-color: #eaf4ff !important;
+}
+
+table.v22-table tbody td.col-method {
+  text-align: left;
+  padding-left: 0.75rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* Source Link Pill */
+.v22-source-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #1d4ed8 !important;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  text-decoration: none !important;
+  transition: all 0.15s ease;
+}
+
+.v22-source-link:hover {
+  background: #2563eb;
+  color: #ffffff !important;
+  border-color: #2563eb;
+}
+
+/* Rank Badges */
+.v22-rank-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  font-weight: 800;
+  font-size: 12.5px;
+  color: #475569;
+}
+
+.v22-rank-1 {
+  background: linear-gradient(135deg, #fef08a, #facc15);
+  color: #854d0e;
+  box-shadow: 0 1px 3px rgba(234, 179, 8, 0.35);
+}
+
+.v22-rank-2 {
+  background: linear-gradient(135deg, #f1f5f9, #cbd5e1);
+  color: #334155;
+}
+
+.v22-rank-3 {
+  background: linear-gradient(135deg, #ffedd5, #fdba74);
+  color: #9a3412;
+}
+
+/* Open-Source & Modality Pills */
+.v22-badge-yes {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.v22-badge-no {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.v22-badge-mod {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  background: #eff6ff;
+  color: #1e40af;
+}
+
+.v22-badge-omni {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  font-weight: 700;
+  background: #f3e8ff;
+  color: #6b21a8;
+}
+
+/* Highlighted Average Column */
+table.v22-table th.col-average {
+  background: linear-gradient(180deg, #cfe4fc 0%, #c2dcfa 100%) !important;
+  color: #1e3a8a !important;
+  border-left: 2px solid #93c5fd;
+  border-right: 2px solid #93c5fd;
+}
+
+table.v22-table td.col-average {
+  background: rgba(219, 234, 254, 0.55) !important;
+  font-weight: 800;
+  color: #1e3a8a;
+  font-size: 14px;
+  border-left: 2px solid #bfdbfe;
+  border-right: 2px solid #bfdbfe;
+}
+
+table.v22-table tbody tr:hover td.col-average {
+  background: rgba(191, 219, 254, 0.78) !important;
+}
+
+/* Best & Second-Best Score Emphasis per Capability Column */
+td.is-best-score {
+  font-weight: 800;
+  color: #1d4ed8;
+}
+
+td.is-second-score {
+  font-weight: 400;
+  color: #1e293b;
+  text-decoration: underline;
+  text-decoration-color: #60a5fa;
+  text-underline-offset: 3px;
+}
+
+.v22-info-boxes {
+  margin-top: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .v22-info-boxes {
+    grid-template-columns: 1fr;
+  }
+}
+
+.v22-info-box {
+  background: #ffffff;
+  border: 1px solid #dbe7f5;
+  border-left: 4px solid #60a5fa;
+  padding: 0.8rem 1.05rem;
+  border-radius: 8px;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #334155;
+}
