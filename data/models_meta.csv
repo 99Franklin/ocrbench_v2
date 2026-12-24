@@ -4,7 +4,7 @@ Gemini-4-Carbon,Gemini-4-Carbon,Blog,https://deepmind.google/models/gemini/,No,O
 Qwen4-Max,Qwen4-Max,Blog,https://qwenlm.github.io/,No,VLM,2.4T,71B
 Kimi-K3.1-Pro,Kimi-K3.1-Pro,Blog,https://www.kimi.com/,Yes,VLM,2.8T,104B
 Claude-Opus-5.5,Claude-Opus-5.5,Blog,https://www.anthropic.com/claude,No,VLM,—,—
-GLM-5.4,GLM-5.4,Blog,https://z.ai/blog,No,VLM,—,—
+GLM-5.4,GLM-5.4,Blog,https://z.ai/blog,Yes,VLM,754B,42B
 MiniMax-M4,MiniMax-M4,Blog,https://www.minimax.io/news,Yes,VLM,2.74T,66B
 Grok-4.7,Grok-4.7,Blog,https://x.ai/,No,VLM,—,—
 Qwen4-35B-A3B,Qwen4-35B-A3B,HuggingFace,https://huggingface.co/Qwen/Qwen4-35B-A3B,Yes,VLM,35B,3.8B
