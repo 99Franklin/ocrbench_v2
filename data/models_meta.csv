@@ -1,0 +1,15 @@
+﻿Model,Display_Name,Source_Label,Source_URL,Open_Source,Modality,LLM_Size,Active_Parameters
+GPT-6.3-Astra,GPT-6.3-Astra,Blog,https://openai.com/,No,Omni-modal,—,—
+Gemini-4-Carbon,Gemini-4-Carbon,Blog,https://deepmind.google/models/gemini/,No,Omni-modal,—,—
+Qwen4-Max,Qwen4-Max,Blog,https://qwenlm.github.io/,No,VLM,2.4T,71B
+Kimi-K3.1-Pro,Kimi-K3.1-Pro,Blog,https://www.kimi.com/,Yes,VLM,2.8T,104B
+Claude-Opus-5.5,Claude-Opus-5.5,Blog,https://www.anthropic.com/claude,No,VLM,—,—
+GLM-5.4,GLM-5.4,Blog,https://z.ai/blog,No,VLM,—,—
+MiniMax-M4,MiniMax-M4,Blog,https://www.minimax.io/news,Yes,VLM,2.74T,66B
+Grok-4.7,Grok-4.7,Blog,https://x.ai/,No,VLM,—,—
+Qwen4-35B-A3B,Qwen4-35B-A3B,HuggingFace,https://huggingface.co/Qwen/Qwen4-35B-A3B,Yes,VLM,35B,3.8B
+MiniCPM-V-4.7-35B-A3B,MiniCPM-V-4.7-35B-A3B,HuggingFace,https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B,Yes,VLM,35B,3B
+Muse-Glimmer-1.5-30B,Muse-Glimmer-1.5-30B,HuggingFace,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B,Yes,VLM,30B,30B
+SenseNova-Loop-9B,SenseNova-Loop-9B,HuggingFace,https://huggingface.co/sensenova/SenseNova-Loop-9B,Yes,VLM,9B,9B
+Molmo3-8B,Molmo3-8B,HuggingFace,https://huggingface.co/allenai/Molmo3-8B,Yes,VLM,8B,8B
+Apertus-v1.5-8B,Apertus-v1.5-8B,arXiv,https://arxiv.org/abs/2610.15542,Yes,Omni-modal,8B,8B
